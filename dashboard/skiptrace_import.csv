@@ -1,7 +1,7 @@
 Address,City,State,Zip,Tag
 32 BEAR RIDGE RD,,GA,,Pre-Foreclosure
 1301 CREEKWOOD CV AND 1311 CREEKWOOD CV,,GA,,Tax Delinquent / Tax Sale
-655 BONA RD,,GA,,Pre-Foreclosure
+655 BONA RD,,GA,,Tax Delinquent / Tax Sale
 1799 BRASELTON HIGHWAY,,GA,,Pre-Foreclosure
 192 PAPER MILL RD,,GA,,Tax Delinquent / Tax Sale
 470 MARBLE SPRINGS RD,,GA,,Tax Delinquent / Tax Sale
@@ -13,3 +13,4 @@ Address,City,State,Zip,Tag
 6693 COLCHESTER PL,,GA,,Tax Delinquent / Tax Sale
 604 OAKMONT LN,,GA,,Tax Delinquent / Tax Sale
 204 OLDE MILL LN,,GA,,Tax Delinquent / Tax Sale
+6384 GARRETT ROAD,,GA,30518,Tax Delinquent / Tax Sale
